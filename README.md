@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 AstroMetric
+
+## What's this?
+
+**AstroMetric** is a web platform for people who love **astronomy, satellites, and rocket engineering**. It brings space data, learning content, and AI-powered assistance into one clean, fast interface, so you can explore the sky, track what's orbiting above you, and understand how rockets work.
+
+---
+
+## Features
+
+- **Astronomy Explorer** – Browse planets, stars, constellations, and celestial events.
+- **Satellite Tracking** – View satellites and their orbits with live-style visual dashboards.
+- **Rocket Engineering Hub** – Learn about launch vehicles, propulsion, and mission profiles.
+- **AI Space Assistant** – Ask questions and get clear, beginner-to-advanced explanations.
+- **User Accounts** – Sign up and log in to save favorites and personalize your feed.
+- **Saved Items & Bookmarks** – Keep track of the objects, satellites, and articles you care about.
+- **Search & Filters** – Quickly find objects, missions, and topics.
+- **Dark, Space-Themed UI** – Built for comfortable viewing, with a fully responsive layout for mobile, tablet, and desktop.
+
+---
+
+## Frontend Stack
+
+| Technology | Purpose |
+| --- | --- |
+| **Next.js** | React framework (routing, SSR/SSG, API integration) |
+| **React.js** | Component-based UI |
+| **TypeScript** | Type-safe, maintainable code |
+| **Tailwind CSS** | Utility-first, responsive styling |
+| **REST APIs** | Fetching space and AI data |
+| **Git & GitHub** | Version control and collaboration |
+
+---
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+# Clone the repository
+git clone https://github.com/raushan-sinha/astrometric.git
+
+# Install dependencies
+cd astrometric
+npm install
+
+# Run the development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Author
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Raushan Kumar Sinha** – [GitHub](https://github.com/raushan-sinha) · [LinkedIn](https://www.linkedin.com/in/raushan-sinha-4b94452a1/)
