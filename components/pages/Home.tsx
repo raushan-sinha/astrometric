@@ -114,7 +114,7 @@ export default function Home() {
                                 href="/astronomy"
                                 className="inline-flex items-center justify-center gap-2 rounded-full bg-[#79AFFF] px-7 py-3.5 text-sm font-semibold text-[#060912] transition-all duration-300 hover:-translate-y-1 hover:bg-[#9BC3FF] hover:shadow-[0_8px_35px_rgba(110,168,255,0.25)]"
                             >
-                                Explore the universe
+                                Satellite News
                                 <span aria-hidden="true">↗</span>
                             </Link>
 
